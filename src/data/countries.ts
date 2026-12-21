@@ -1306,7 +1306,7 @@ export const countries: Country[] = [
     officialName: '赤道ギニア共和国',
     capital: 'マラボ',
     note: '1827年、奴隷貿易取締りの拠点として英国がポートクラレンスを築いたのが始まりです。1843年にスペイン領となりサンタイサベルと改称され、1973年には植民地化以前この地を治めたブビ族の首長の名にちなみマラボへ改められました。',
-    specialType: null,
+    specialType: 'typeA',
     includeInQuiz: true,
     mofaUrl: 'https://www.mofa.go.jp/mofaj/area/eq_guinea/index.html',
   },

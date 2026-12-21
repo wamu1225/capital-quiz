@@ -215,7 +215,7 @@ export function todayDateStr(): string {
 }
 
 /** 「訳ありの首都」トリビアモード＝specialType付きの国だけを出題。
- * 全件（17か国）を一度に出すと1分では終わらないため、1回はROUND_SIZE問まで
+ * 全件（20か国）を一度に出すと1分では終わらないため、1回はROUND_SIZE問まで
  * ＝残りは次に遊んだときに出る（毎回シャッフルするので何度か遊べば全件に当たる）。 */
 export function triviaQuestions(count = ROUND_SIZE): Question[] {
   const pool = countries.filter((c) => c.specialType && c.includeInQuiz);
