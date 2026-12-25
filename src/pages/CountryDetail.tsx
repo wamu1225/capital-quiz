@@ -29,7 +29,7 @@ export default function CountryDetail({ id }: { id: string }) {
 
   return (
     <>
-      <p style={{ fontSize: '0.85rem', color: '#6b7380', marginBottom: 8 }}>
+      <p style={{ fontSize: '0.85rem', color: '#69717e', marginBottom: 8 }}>
         <a href={href('/countries/')}>国と首都の一覧</a> ／ {REGION_LABELS[country.region]}
       </p>
       <h1 className="content-h1" style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -46,7 +46,7 @@ export default function CountryDetail({ id }: { id: string }) {
           marginBottom: 20,
         }}
       >
-        <div style={{ fontSize: '0.8rem', color: '#c9963c', fontWeight: 700, marginBottom: 4 }}>首都</div>
+        <div style={{ fontSize: '0.8rem', color: '#926d2b', fontWeight: 700, marginBottom: 4 }}>首都</div>
         <div style={{ fontSize: '1.6rem', fontWeight: 700, color: '#16324a' }}>{country.capital}</div>
       </div>
 
@@ -85,7 +85,7 @@ export default function CountryDetail({ id }: { id: string }) {
 
       {regionMates.length > 0 && (
         <div style={{ marginBottom: 20 }}>
-          <div style={{ fontSize: '0.85rem', color: '#6b7380', fontWeight: 700, marginBottom: 6 }}>
+          <div style={{ fontSize: '0.85rem', color: '#69717e', fontWeight: 700, marginBottom: 6 }}>
             {REGION_LABELS[country.region]}の他の国
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px' }}>
